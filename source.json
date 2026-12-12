@@ -1,6 +1,16 @@
 {
   "owner": "lukka",
   "repo": "run-cmake",
-  "version": "",
-  "url": "https://github.com/lukka/run-cmake"
+  "version": "v10.10",
+  "commit_sha": "76658db15ceac8e3f1de7c7f700a7d824914048a",
+  "url": "https://github.com/lukka/run-cmake",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/lukka/run-cmake/v10.10/sha256-df03a3a84ae5e6aab75f2c47dc76add55daf52051c37b9409961d5c5897c2ceb.tar.gz",
+    "sha256": "df03a3a84ae5e6aab75f2c47dc76add55daf52051c37b9409961d5c5897c2ceb",
+    "size_bytes": 473519
+  }
 }
